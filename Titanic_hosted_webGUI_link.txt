@@ -1,0 +1,6 @@
+Name: Afilaka Precious Peter
+Matric Number: 22CH031981
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application:https://titanic-project-aina.onrender.com/predict
+GitHub repository link: https://github.com/HappyNatsu10/Titanic_Project
